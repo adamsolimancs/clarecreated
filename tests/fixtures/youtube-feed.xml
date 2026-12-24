@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>clare</title>
+ <entry>
+  <yt:videoId>ObyriEIfz4U</yt:videoId>
+  <title>how good does this look? | brown sugar shaken espresso #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ObyriEIfz4U"/>
+  <published>2026-02-16T22:42:52+00:00</published>
+  <media:group><media:description>#coffee #drinkideas</media:description></media:group>
+ </entry>
+ <entry>
+  <yt:videoId>oQwfZzrhKcA</yt:videoId>
+  <title>the 5 best avocado toast #recipes 🥑 #foodshorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/oQwfZzrhKcA"/>
+  <published>2026-02-18T21:33:27+00:00</published>
+  <media:group><media:description>#avocadotoast #breakfastideas #snackideas
+
+I am very picky about my avocado toast, no dessert here</media:description></media:group>
+ </entry>
+ <entry>
+  <yt:videoId>5iqJQA_yg7c</yt:videoId>
+  <title>chocolate &amp; strawbb overnight oats 🍓🍫 recipe on my instagram @clarecreated #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5iqJQA_yg7c"/>
+  <published>2025-08-19T20:00:04+00:00</published>
+  <media:group><media:description></media:description></media:group>
+ </entry>
+ <entry>
+  <yt:videoId>vlogvlogvlo</yt:videoId>
+  <title>exam week vlog #college</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vlogvlogvlo"/>
+  <published>2026-02-20T00:00:00+00:00</published>
+ </entry>
+ <entry>
+  <title>an entry with no video id</title>
+  <published>2026-02-20T00:00:00+00:00</published>
+ </entry>
+</feed>

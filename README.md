@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# clarecreated
 
-## Getting Started
-
-First, run the development server:
+Promo site for [@clarecreated](https://www.instagram.com/clarecreated/): it sends visitors to Clare's
+Instagram, TikTok, and YouTube, and to her brand deals. Next.js App Router, Tailwind v4, hosted at
+[clarecreated.com](https://clarecreated.com).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm test        # recipe feed parsing
+npm run lint
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Changing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Links, handles, follower counts, deals, series, and the contact email are all in
+[`app/lib/site.ts`](app/lib/site.ts). Clare's bio is in `app/(pages)/(external)/about/page.tsx`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Colors and fonts are the tokens at the top of [`app/globals.css`](app/globals.css).
 
-## Learn More
+## Where recipes come from
 
-To learn more about Next.js, take a look at the following resources:
+New YouTube videos appear on their own. `app/lib/recipes` reads Clare's public YouTube feeds (no API key)
+and refreshes every 30 minutes.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- If the channel feed fails, the last good page stays up.
+- If it fails during a build, `/recipes` shows an error with a retry button, and the home page shows
+  `favoriteVideos` from `site.ts`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Components
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+app/ui
+├── components/   Reusable pieces: button, CopyButton, CoverImage, ExternalLink, Skeleton, StatusMessage
+├── layout/       SiteShell (header, main, footer)
+├── social/       FollowLinks, FollowBand
+├── home/         FeedWall, Intro, SeriesSection, DealsSection
+├── recipes/      RecipeBrowser (loading, error, empty, filtered), RecipeGrid, RecipeCard, CategoryFilter
+└── icons.tsx
+```
