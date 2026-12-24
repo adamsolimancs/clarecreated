@@ -7,7 +7,7 @@ export function Footer() {
   return (
     <footer
       id="contact"
-      className="page-gutter mt-auto bg-matcha-deep py-12 text-linen [--focus-ring:var(--color-petal)] sm:py-16"
+      className="page-gutter mt-auto bg-mint py-12 sm:py-16"
     >
       <div className="mx-auto flex max-w-7xl flex-col gap-10">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
@@ -16,15 +16,11 @@ export function Footer() {
             <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-3">
               <a
                 href={`mailto:${contactEmail}`}
-                className="inline-flex min-h-11 items-center rounded-md text-lg underline decoration-linen/50 underline-offset-4 transition-colors duration-200 hover:decoration-linen"
+                className="inline-flex min-h-11 items-center rounded-md text-lg underline decoration-blueberry/40 underline-offset-4 transition-colors duration-200 hover:decoration-blueberry"
               >
                 {contactEmail}
               </a>
-              <CopyButton
-                value={contactEmail}
-                noun="email"
-                className="text-linen ring-linen/50 hover:bg-linen/10 hover:ring-linen"
-              />
+              <CopyButton value={contactEmail} noun="email" />
             </div>
           </div>
 
@@ -35,7 +31,7 @@ export function Footer() {
                 <li key={platform}>
                   <ExternalLink
                     href={href}
-                    className="grid size-11 place-items-center rounded-full transition-colors duration-200 hover:bg-linen/15"
+                    className="grid size-11 place-items-center rounded-full transition-colors duration-200 hover:bg-sheet/60"
                   >
                     <Icon className="size-6" />
                     <span className="sr-only">{name}</span>
@@ -46,7 +42,7 @@ export function Footer() {
           </ul>
         </div>
 
-        <p className="text-sm text-linen/80">
+        <p className="text-sm text-blueberry-soft">
           © {new Date().getFullYear()} {siteName}. made with love for food lovers everywhere.
         </p>
       </div>

@@ -34,7 +34,7 @@ export function RecipeCard({
         />
         <span
           aria-hidden="true"
-          className="absolute bottom-2.5 left-2.5 grid size-9 place-items-center rounded-full bg-sheet text-blueberry transition-[background-color,color,transform] duration-200 ease-settle group-hover:scale-110 group-hover:bg-matcha group-hover:text-white group-active:scale-95"
+          className="absolute bottom-2.5 left-2.5 grid size-9 place-items-center rounded-full bg-sheet transition-[background-color,transform] duration-200 ease-settle group-hover:scale-110 group-hover:bg-mint group-active:scale-95"
         >
           <Play className="size-4 translate-x-px fill-current" />
         </span>

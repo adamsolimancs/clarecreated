@@ -5,16 +5,18 @@ import { usePathname } from "next/navigation";
 import { navLinks, siteName } from "@/app/lib/site";
 import { cn } from "@/app/lib/utils";
 
-/** The underline marks hover and the current page, and pulses while a slow page is on its way. */
+/** A mint marker stroke for hover and the current page. It pulses while a slow page is on its way. */
 function NavLabel({ children }: { children: string }) {
   const { pending } = useLinkStatus();
 
   return (
     <span
       className={cn(
-        "bg-[linear-gradient(var(--color-matcha),var(--color-matcha))] bg-[position:0_100%] bg-no-repeat pb-0.5",
-        "transition-[background-size] duration-300 ease-settle group-hover:bg-[length:100%_2px] group-aria-[current=page]:bg-[length:100%_2px]",
-        pending ? "animate-pulse bg-[length:100%_2px]" : "bg-[length:0%_2px]",
+        "bg-[linear-gradient(var(--color-mint),var(--color-mint))] bg-[position:0_100%] bg-no-repeat -mx-1 px-1",
+        "transition-[background-size] duration-300 ease-settle group-hover:bg-[length:100%_55%] group-aria-[current=page]:bg-[length:100%_55%]",
+        // Mint alone is too faint to mark the current page, so it also gets an ink underline.
+        "decoration-2 underline-offset-4 group-aria-[current=page]:underline",
+        pending ? "animate-pulse bg-[length:100%_55%]" : "bg-[length:0%_55%]",
       )}
     >
       {children}
@@ -31,7 +33,7 @@ export function Header() {
         <Link
           href="/"
           aria-current={pathname === "/" ? "page" : undefined}
-          className="-ml-1 inline-flex min-h-11 items-center rounded-md px-1 font-display text-2xl transition-colors duration-200 hover:text-matcha sm:text-[1.75rem]"
+          className="-ml-1 inline-flex min-h-11 items-center rounded-md px-1 font-display text-2xl transition-colors duration-200 hover:text-blueberry-soft sm:text-[1.75rem]"
         >
           {siteName}
         </Link>

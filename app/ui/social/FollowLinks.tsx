@@ -18,7 +18,7 @@ export function FollowLinks({ className }: { className?: string }) {
               href={href}
               className={cn(
                 "group flex h-full items-center gap-3 rounded-2xl p-3.5 transition-[background-color,transform] duration-200 ease-settle active:scale-[0.98] lg:gap-4 lg:p-4",
-                isPrimary ? "bg-matcha text-white hover:bg-matcha-deep" : "bg-sheet hover:bg-petal",
+                isPrimary ? "bg-mint hover:bg-mint-deep" : "bg-sheet hover:bg-mint",
               )}
             >
               <Icon className={cn("shrink-0", isPrimary ? "size-8" : "size-6")} />
@@ -27,7 +27,7 @@ export function FollowLinks({ className }: { className?: string }) {
                   {isPrimary ? `Follow on ${name}` : name}
                 </span>
                 {isPrimary ? (
-                  <span className="block text-sm text-white/90">
+                  <span className="block text-sm text-blueberry-soft">
                     {handle}, {detail}
                   </span>
                 ) : (

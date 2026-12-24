@@ -3,9 +3,6 @@ import { instagramPicks } from "@/app/lib/site";
 import { ExternalLink } from "@/app/ui/components/ExternalLink";
 import { FollowLinks } from "@/app/ui/social/FollowLinks";
 
-const textLink =
-  "rounded-sm font-semibold underline decoration-matcha decoration-2 underline-offset-4 transition-colors duration-200 hover:text-matcha";
-
 export function Intro() {
   return (
     <div className="page-gutter pt-6 pb-10 md:py-10">
@@ -25,14 +22,14 @@ export function Intro() {
         </section>
 
         <p className="text-blueberry-soft md:col-span-2">
-          <Link href="/recipes" className={`${textLink} text-blueberry`}>
+          <Link href="/recipes" className="text-link text-blueberry">
             See all recipes
           </Link>
           {" or watch two favorites on Instagram: "}
           {instagramPicks.map(({ title, href }, index) => (
             <span key={href}>
               {index > 0 && " and "}
-              <ExternalLink href={href} className={`${textLink} text-blueberry`}>
+              <ExternalLink href={href} className="text-link text-blueberry">
                 {title}
               </ExternalLink>
             </span>

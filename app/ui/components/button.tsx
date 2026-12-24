@@ -15,7 +15,7 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        primary: "bg-matcha text-white hover:bg-matcha-deep",
+        primary: "bg-mint text-blueberry hover:bg-mint-deep",
         outline: "text-blueberry ring-[1.5px] ring-inset ring-blueberry/35 hover:ring-blueberry hover:bg-sheet/60",
       },
     },

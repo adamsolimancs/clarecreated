@@ -42,7 +42,7 @@ export function SeriesSection() {
               <p className="mt-1 max-w-[40ch] text-blueberry-soft">{description}</p>
               <ExternalLink
                 href={`https://www.youtube.com/watch?v=${videoIds[0]}&list=${playlistId}`}
-                className="mt-3 inline-block font-semibold underline decoration-matcha decoration-2 underline-offset-4 outline-none transition-colors duration-200 group-hover:text-matcha after:absolute after:inset-0"
+                className="mt-3 inline-block text-link outline-none after:absolute after:inset-0"
               >
                 Watch the {title} series
               </ExternalLink>
