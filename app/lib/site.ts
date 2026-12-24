@@ -3,7 +3,8 @@
  * Components only decide how it looks.
  */
 
-export const siteUrl = "https://clarecreated.com";
+/** The www address, because Vercel redirects the bare domain to it. */
+export const siteUrl = "https://www.clarecreated.com";
 export const siteName = "clarecreated";
 export const siteDescription =
   "Delicious recipes, cooking tips, and lifestyle fun from @clarecreated. Follow on Instagram and TikTok for daily food inspo!";
