@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Point to the sitemap
-Sitemap: https://clarecreated.com/sitemap.xml
+Sitemap: https://www.clarecreated.com/sitemap.xml
