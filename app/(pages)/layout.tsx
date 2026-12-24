@@ -1,19 +1,5 @@
-import Header from '@/app/ui/Header';
-import Footer from '@/app/ui/Footer';
+import { SiteShell } from "@/app/ui/layout/SiteShell";
 
-export default function OverviewLayout({
-    children,
-}: Readonly<{
-    children: React.ReactNode;
-}>) {
-
-    return (
-        <div>
-            <Header />
-            <main>
-                {children}
-            </main>
-            <Footer />
-        </div>
-    );
+export default function PagesLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <SiteShell>{children}</SiteShell>;
 }

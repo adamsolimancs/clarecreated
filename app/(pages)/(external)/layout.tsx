@@ -1,16 +1,10 @@
-import MediaBanner from '@/app/ui/MediaBanner';
+import { FollowBand } from "@/app/ui/social/FollowBand";
 
-export default function OverviewLayout({
-    children,
-}: Readonly<{
-    children: React.ReactNode;
-}>) {
-    return (
-        <div>
-            <main>
-                {children}
-            </main>
-            <MediaBanner className="pt-12" />
-        </div>
-    );
+export default function InnerPageLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <>
+      {children}
+      <FollowBand />
+    </>
+  );
 }
